@@ -1,0 +1,8 @@
+A simple Python script using NumPy to simulate basic robot math and sensor checks.
+
+What's Inside the Code
+
+• Waypoint Navigation: Finds the path and straight-line distance from the robot's current position to a charger.
+• Sensor Array Slicing: Checks array shape/dimensions and pulls out specific sensor values.
+• Shake Detection: Uses standard deviation (np.std) to check if a sensor is shaking too much to be trusted.
+• 2D Grid Math: Scales, subtracts, flips (.T), and multiplies (@) 2D number grids.
